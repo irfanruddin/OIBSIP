@@ -6,6 +6,7 @@ on:
     paths:
       - "WebDev-L2-Calculator/**"
       - "WebDev-L2-TributePage/**"
+      - "WebDev-L2-TodoApp/**"
       - ".github/workflows/static.yml"
   workflow_dispatch:
 
@@ -39,6 +40,8 @@ jobs:
           cp -R WebDev-L2-Calculator/. public/
 
           cp -R WebDev-L2-TributePage/. public/tribute-page/
+
+          cp -R WebDev-L2-TributePage/. public/TodoApp/
 
       - name: Upload website files
         uses: actions/upload-pages-artifact@v4
