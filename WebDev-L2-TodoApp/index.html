@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f4f6fb" />
+    <title>My To-Do List</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <h1>My To-Do List</h1>
+      <p>Organize your tasks and get things done.</p>
+    </header>
+    <form class="task-input" id="taskForm">
+      <label class="visually-hidden" for="taskInput">New task</label>
+      <input
+        type="text"
+        id="taskInput"
+        placeholder="What needs to get done?"
+        maxlength="500"
+        required
+      />
+      <button id="addTaskBtn" type="submit">
+        <b style="font-size: larger; font-weight: 800">+</b> Add Task
+      </button>
+    </form>
+    <p
+      class="status-message"
+      id="statusMessage"
+      role="status"
+      aria-live="polite"
+    ></p>
+    <main class="task-container">
+      <section class="task-list pending">
+        <h2 id="pendingHeading">
+          Pending Tasks <span id="pendingCount">0 pending</span>
+        </h2>
+        <p class="empty-state" id="pendingEmpty">
+          You're all caught up. Add a task to get started.
+        </p>
+        <ul id="pendingTasks" aria-labelledby="pendingHeading"></ul>
+      </section>
+
+      <section class="task-list completed">
+        <h2 id="completedHeading">
+          Completed Tasks <span id="completedCount">0 completed</span>
+        </h2>
+        <p class="empty-state" id="completedEmpty">
+          Completed tasks will show up here.
+        </p>
+        <ul id="completedTasks" aria-labelledby="completedHeading"></ul>
+      </section>
+    </main>
+  </body>
+</html>
