@@ -35,13 +35,13 @@ jobs:
 
       - name: Prepare website files
         run: |
-          mkdir -p public/tribute-page
+          mkdir -p public/tribute-page public/TodoApp
 
           cp -R WebDev-L2-Calculator/. public/
 
           cp -R WebDev-L2-TributePage/. public/tribute-page/
 
-          cp -R WebDev-L2-TributePage/. public/TodoApp/
+          cp -R WebDev-L2-TodoApp/. public/TodoApp/
 
       - name: Upload website files
         uses: actions/upload-pages-artifact@v4
