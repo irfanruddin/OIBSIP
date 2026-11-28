@@ -38,7 +38,13 @@
           Pending Tasks <span id="pendingCount">0 pending</span>
         </h2>
         <p class="empty-state" id="pendingEmpty">
-          You're all caught up. Add a task to get started.
+          <img
+            class="empty-state-image"
+            src="assets/to-do-list.svg"
+            alt=""
+            aria-hidden="true"
+          />
+          <span>You're all caught up. Add a task to get started.</span>
         </p>
         <ul id="pendingTasks" aria-labelledby="pendingHeading"></ul>
       </section>
@@ -48,7 +54,13 @@
           Completed Tasks <span id="completedCount">0 completed</span>
         </h2>
         <p class="empty-state" id="completedEmpty">
-          Completed tasks will show up here.
+          <img
+            class="empty-state-image"
+            src="assets/checklist.svg"
+            alt=""
+            aria-hidden="true"
+          />
+          <span>Completed tasks will show up here.</span>
         </p>
         <ul id="completedTasks" aria-labelledby="completedHeading"></ul>
       </section>
