@@ -1,6 +1,7 @@
 # My To-Do List
 
 A responsive to-do app built with vanilla HTML, CSS, and JavaScript. Tasks are grouped into Pending and Completed lists.
+Live: https://irfanruddin.github.io/OIBSIP/TodoApp/
 
 ## Features
 
