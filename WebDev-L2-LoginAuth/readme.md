@@ -4,6 +4,8 @@ A simple and responsive browser-only login demo developed as part of **Level 2 â
 
 The application demonstrates registration, login, a client-side dashboard check, and logout using JavaScript and browser storage. It is an educational example, not production authentication.
 
+Live: https://irfanruddin.github.io/OIBSIP/LoginAuth/
+
 ## ðŸš€ Features
 
 ### 1. User Registration
