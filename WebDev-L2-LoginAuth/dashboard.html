@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Dashboard | Authentication System</title>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div class="dashboard-container">
+      <header class="dashboard-header">
+        <div>
+          <h1>My Dashboard</h1>
+          <p>Welcome to your personal space.</p>
+        </div>
+
+        <button id="logoutBtn">Logout</button>
+      </header>
+
+      <main class="dashboard-content">
+        <div class="welcome-card">
+          <h2>Welcome, <span id="userName">User</span>!</h2>
+          <p>You have successfully logged in.</p>
+        </div>
+
+        <div class="account-card">
+          <h2>Account Information</h2>
+
+          <div class="account-details">
+            <p>
+              <strong>Full Name:</strong>
+              <span id="dashboardName">-</span>
+            </p>
+
+            <p>
+              <strong>Email Address:</strong>
+              <span id="dashboardEmail">-</span>
+            </p>
+
+            <p>
+              <strong>Account Status:</strong>
+              <span class="status-active">Active</span>
+            </p>
+          </div>
+        </div>
+      </main>
+
+      <footer class="dashboard-footer">
+        <p>Login Authentication System | Oasis Infobyte Task 4</p>
+      </footer>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
